@@ -1,0 +1,5 @@
+dataset,role,tuning_allowed,paired_mi_me
+physionet_unilateral,development_and_internal_subject_test,True,True
+physionet_bilateral,unseen_task_test,False,True
+milimbeeg,auxiliary_development_domain,True,True
+chang2025,primary_external_replication,False,True

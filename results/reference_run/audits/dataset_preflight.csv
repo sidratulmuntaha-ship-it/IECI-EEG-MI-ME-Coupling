@@ -1,0 +1,4 @@
+dataset,role,path,exists,required
+PhysioNet EEGMMIDB,training + internal locked tests,<DATA_ROOT>/Physionet_EEG/files,True,True
+MILimbEEG,auxiliary development domain,<DATA_ROOT>/MILimbEEG/extracted,True,True
+Chang2025,primary locked external,<DATA_ROOT>/Chang2025_NEMAR/nm000271,True,True

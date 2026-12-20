@@ -1,0 +1,2 @@
+dataset,n_epochs,n_subjects,n_conditions,n_tasks,nan_samples,shape
+milimbeeg,3599,60,2,6,0,"(3599, 16, 375)"

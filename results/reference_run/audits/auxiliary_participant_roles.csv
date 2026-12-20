@@ -1,0 +1,61 @@
+ID Subject,Limb loss,Neurological disorder,COVID-19,subject,population_sensitivity_exclude,covid_history,role
+S1,No,No,No,1,False,False,training
+S2,No,No,No,2,False,False,training
+S3,No,No,No,3,False,False,training
+S4,No,No,Yes (February 2020),4,False,True,training
+S5,No,No,Si ,5,False,True,training
+S6,No,No,No,6,False,False,training
+S7,No,No,No,7,False,False,training
+S8,No,No,No,8,False,False,training
+S9,No,No,No,9,False,False,training
+S10,No,No,No,10,False,False,training
+S11,No,No,No,11,False,False,training
+S12,No,No,No,12,False,False,training
+S13,No,No,Yes (Abril 2020),13,False,True,validation
+S14,No,No,No,14,False,False,validation
+S15,No,No,No,15,False,False,training
+S16,No,No,No,16,False,False,training
+S17,"Yes, Amputation of right leg below the knee",No,No,17,True,False,training
+S18,No,No,Yes (Febrero 2022),18,False,True,training
+S19,No,No,No,19,False,False,training
+S20,No,No,No,20,False,False,training
+S21,"Yes, Amputation on both hands",No,No,21,True,False,training
+S22,No,"Yes, ICP for ventricular infarction with hydrocephalus",No,22,True,False,training
+S23,No,No,No,23,False,False,training
+S24,No,No,No,24,False,False,training
+S25,No,No,No,25,False,False,training
+S26,No,No,Yes (January 2022),26,False,True,training
+S27,No,No,Yes (January 2022),27,False,True,training
+S28,No,No,No ,28,False,False,validation
+S29,No,No,No,29,False,False,validation
+S30,No,No,No,30,False,False,training
+S31,No,No,No,31,False,False,training
+S32,No,No,Yes (August 2021) ,32,False,True,training
+S33,No,No,Yes (October 2021),33,False,True,training
+S34,No ,No,No,34,False,False,training
+S35,No,No,No,35,False,False,training
+S36,No,No,No,36,False,False,training
+S37,No,No,No,37,False,False,training
+S38,No,No,Yes (December 2020),38,False,True,training
+S39,No,No,No,39,False,False,training
+S40,No,No,Yes (March 2021),40,False,True,training
+S41,No,No,No,41,False,False,training
+S42,No,No,No,42,False,False,training
+S43,No,No,Yes (September 2021),43,False,True,training
+S44,No,No,No,44,False,False,validation
+S45,No,No,No,45,False,False,training
+S46,No,No,No,46,False,False,validation
+S47,No,No,Yes (July 2021),47,False,True,validation
+S48,No,No,Yes (January 2022),48,False,True,validation
+S49,No,No,Yes (June 2021),49,False,True,validation
+S50,No,No,Yes (December 2021),50,False,True,training
+S51,No,No,No,51,False,False,training
+S52,No,No,No,52,False,False,validation
+S53,No,No,No,53,False,False,training
+S54,No,No,Yes (November 2021),54,False,True,training
+S55,No,No,No,55,False,False,validation
+S56,No,No,Yes (January 2022),56,False,True,training
+S57,No,No,Yes (October 2021),57,False,True,training
+S58,No,No,No,58,False,False,validation
+S59,No,No,No,59,False,False,training
+S60,No,No,Yes (January 2022),60,False,True,training

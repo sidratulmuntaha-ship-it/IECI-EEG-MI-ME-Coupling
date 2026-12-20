@@ -1,0 +1,32 @@
+{
+  "version": "7.4",
+  "mode": "full",
+  "execution": "augment_existing",
+  "implementation_sha256": "4cec3f1eb656e844fca5cb360e5b16e13e9761bba6532288c5d78fa2c3a4a597",
+  "datasets": [
+    "physionet",
+    "milimbeeg",
+    "chang2025"
+  ],
+  "training_signature": "c6f4ef1755be6090e33f0e74ad12a339879174dbef678a48c2e9cdcb17b14cb8",
+  "source_training_protocol_sha256": "62895dd072c4177c634c4464d3e994f9e3e46a04c3f8a4027ce47dbce1a6fbd4",
+  "primary_endpoint": "subject-level IECI; original centered/unit-normalized prototype score",
+  "comparisons": "learned minus bandpower_cosine and random25: one Holm family of six tests",
+  "ablation_family": "six primary-minus-control comparisons; balanced subset and full ensemble shown separately",
+  "random_initializations": 25,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "sensitivities": {
+    "population": true,
+    "checkpoint_selection": true,
+    "normalization_retraining": false
+  },
+  "interpretation": "exploratory internal evaluation; non-blinded dataset-specific external replication",
+  "statistics": "participants are sampling units; no fold/seed pseudoreplication",
+  "qc": "audit inherited QC; additional amplitude flags are sensitivity only, not silent cohort changes"
+}
