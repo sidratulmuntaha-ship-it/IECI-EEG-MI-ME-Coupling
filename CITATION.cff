@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its reference results, please cite the associated study and the original EEG datasets."
+title: "IECI: End-to-End EEG Motor Imagery-Execution Coupling Workflow"
+type: software
+authors:
+  - family-names: Muntaha
+    given-names: Sidratul
+  - family-names: Jany
+    given-names: Rafsan
+  - family-names: Hossain
+    given-names: Md. Azam
+  - family-names: Kamal
+    given-names: Abu Raihan Mostofa
+version: 1.0.0
+date-released: 2026-12-20
+repository-code: "https://github.com/sidratulmuntaha-ship-it/MSc-Thesis-MI-ME-Coupling"
+keywords:
+  - electroencephalography
+  - motor imagery
+  - motor execution
+  - contrastive learning
+  - brain-computer interface
+  - measurement reliability
+
