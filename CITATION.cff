@@ -13,6 +13,7 @@ authors:
     given-names: Abu Raihan Mostofa
 version: 1.0.0
 date-released: 2026-12-20
+license: MIT
 repository-code: "https://github.com/sidratulmuntaha-ship-it/MSc-Thesis-MI-ME-Coupling"
 keywords:
   - electroencephalography

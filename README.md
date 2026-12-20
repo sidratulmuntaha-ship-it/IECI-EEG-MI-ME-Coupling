@@ -101,6 +101,16 @@ reproduction.
 Citation metadata are provided in [`CITATION.cff`](CITATION.cff). Please also
 cite the original datasets used in any analysis.
 
+## Licensing
+
+- Source code and notebooks are licensed under the
+  [MIT License](LICENSE).
+- Original figures, tables, documentation, metadata and released research
+  artifacts are licensed under
+  [Creative Commons Attribution 4.0 International](LICENSE-CONTENT.md).
+- Public EEG datasets are not redistributed and remain subject to their
+  original licenses and terms.
+
 ## Development history
 
 Files under `Archive/` document the research and debugging process. Some are
