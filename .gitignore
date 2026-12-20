@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ============================================================
+# IECI project: local datasets and generated working files
+# ============================================================
+
+# Public EEG datasets must be downloaded separately
+data/
+datasets/
+Physionet_EEG/
+MILimbEEG/
+Chang2025_NEMAR/
+
+# Local caches and complete execution directories
+*_cache/
+*_output/
+cache/
+outputs/
+
+# EEG and numerical data
+*.edf
+*.bdf
+*.set
+*.fdt
+*.npy
+*.npz
+*.mat
+
+# Model checkpoints are distributed through the frozen release archive
+*.pt
+*.pth
+*.ckpt
+
+# Full result archives belong in GitHub Releases/Zenodo
+*.zip
+*.tar
+*.tar.gz
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
